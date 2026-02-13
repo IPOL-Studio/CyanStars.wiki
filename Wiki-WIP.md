@@ -1,1 +1,0 @@
-IPOL-Studio/CyanStars.wiki
